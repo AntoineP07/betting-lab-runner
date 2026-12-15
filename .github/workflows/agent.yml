@@ -30,7 +30,7 @@ permissions:
 jobs:
   session:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
         with:
@@ -95,7 +95,7 @@ jobs:
             git push (le workflow pousse après contrôle) ; termine par une note de passation dans journal/.
           claude_args: |
             --model claude-opus-5-5
-            --max-turns 250
+            --max-turns 400
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Agent,Bash(python *),Bash(python3 *),Bash(pip install *),Bash(pytest *),Bash(git add *),Bash(git commit *),Bash(git status*),Bash(git log *),Bash(git diff *),Bash(git show *),Bash(git rm *),Bash(cp *),Bash(cd *),Bash(echo *),Bash(grep *),Bash(sed *),Bash(find *),Bash(awk *),Bash(od *),Bash(cut *),Bash(diff *),Bash(mv *),Bash(rm *),Bash(touch *),Bash(pip list*),Bash(pip show*),Bash(ls *),Bash(cat *),Bash(head *),Bash(tail *),Bash(wc *),Bash(mkdir *),Bash(sort *),Bash(jq *),Bash(date *)"
 
       - name: Transcription vers le bucket privé
