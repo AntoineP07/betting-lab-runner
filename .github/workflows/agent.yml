@@ -91,7 +91,7 @@ jobs:
             Date et heure UTC réelles : ${{ steps.ctx.outputs.now }}. C'est la seule source de vérité pour les noms de fichiers,
             les dossiers research/, les notes journal/ et les champs ts du ledger : ne déduis jamais la date des fichiers existants.
             ${{ inputs.focus }}
-            Contraintes d'exécution : une seule unité de travail ; commits locaux en français ; AUCUN
+            Contraintes d'exécution : une seule unité de travail, menée à fond (la session peut durer jusqu'à 90 minutes : ne conclus pas au premier résultat, vérifie-le et creuse-le avant) ; commits locaux en français ; AUCUN
             git push (le workflow pousse après contrôle) ; termine par une note de passation dans journal/.
           claude_args: |
             --model claude-sonnet-5-5
